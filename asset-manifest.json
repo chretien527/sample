@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/https//chretien527.github.io/sample/static/css/main.e6c13ad2.css",
+    "main.js": "/https//chretien527.github.io/sample/static/js/main.84f26511.js",
+    "static/js/453.321ce878.chunk.js": "/https//chretien527.github.io/sample/static/js/453.321ce878.chunk.js",
+    "index.html": "/https//chretien527.github.io/sample/index.html",
+    "main.e6c13ad2.css.map": "/https//chretien527.github.io/sample/static/css/main.e6c13ad2.css.map",
+    "main.84f26511.js.map": "/https//chretien527.github.io/sample/static/js/main.84f26511.js.map",
+    "453.321ce878.chunk.js.map": "/https//chretien527.github.io/sample/static/js/453.321ce878.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.84f26511.js"
+  ]
+}
