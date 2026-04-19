@@ -1,67 +1,119 @@
 import React, {useState} from "react";
 import "./form.css";
 
-function ContactForm() {
-    const [formData, setFormData] = useState({
-        name:"",
-        email:"",
-        message:""
+function ContactForm(){
+    const [form, setForm] = useState({
+        firstname:"",
+        lastname:"",
+        email_address:"",
+        subject:"",
+        Message:"",
+        select:"",
+        check:""
     });
+    const privacy = "privacy policy"; 
 
     const handleChange = (e) => {
-        const {name, value} = e.target;
-        setFormData((prev) => ({
+        const {name,value} = e.target;
+        setForm((prev) => ({
             ...prev,
             [name]:value
         }));
     };
+    const handleSubmit = (e) => {
+        e.preventDefault();
+        alert(`Thanks ${form.firstname} ${form.lastname}! Your message has been received.`);
+        console.log("Form submitted:", form);
+    };
 
-const handleSubmit = (e) => {
-    e.preventDefault();
-    console.log("Form submitted:",formData);
-    alert(`Thanks, ${formData.name}! Your message has been received.`);
-};
+    return(
+        <form onSubmit={handleSubmit} className="form">
+            <div className="overall">
+            <div className="div">
+                <button className="contact_us">Contact us</button>
+                <h2>Get in touch</h2>
+                <p>We'll get back to you within 24 hours.</p>
+            </div>
 
-return(
-    <form onSubmit={handleSubmit} style={{maxWidth: "400px", margin: "auto"}}>
-        <label>
-            Name:
-            <input 
-            type="text"
-            name="name"
-            value={formData.name}
-            onChange={handleChange}
-            required
-         />
-        </label>
-        <br />
-
-        <label>
-            Email:
+            <div className="sdiv">
+            <div className="names">
+            <label className="first">
+                FIRST NAME
+                <input
+                placeholder="Ada"
+                className="firstname"
+                type="text"
+                name="firstname"
+                value={form.firstname}
+                onChange={handleChange}
+                required />
+            </label>
+            <br />
+            <label className="last">
+                LAST NAME
+                <input
+                placeholder="Lovelace"
+                className="lastname"
+                type="text"
+                name="lastname"
+                value={form.lastname}
+                onChange={handleChange}
+                required />
+            </label>
+            </div>
+            <br />
+            <label>
+                EMAIL ADDRESS
+                <input
+                placeholder="ada@example.com"
+                className="email"
+                type="email"
+                name="email_address"
+                value={form.email_address}
+                onChange={handleChange}
+                required />
+            </label>
+            <br />
+            <label className="subject">
+                SUBJECT
+                <select onChange={handleChange} className="dropdown" value={form.select} required>
+                    <option value="select a topic">Select a topic...</option>
+                    <option value="General Inquiry">General Inquiry</option>
+                    <option value="Support">Support</option>
+                    <option value="Partnerships">Partnerships</option>
+                    <option value="Other">Other</option>
+                </select>
+            </label>
+            <br />
+            <label className="message">
+                MESSAGE
+                <textarea
+                className="textarea"
+                name="message"
+                placeholder="Tell us what's on your mind..."
+                value={form.message}
+                onChange={handleChange}
+                required                
+                />
+            </label>
+            <br />
             <input
-            type="email"
-            name="email"
-            value={formData.email}
+            className="check"
+            type="checkbox"
+            value="check"
+            name="check"
+            id="check"
             onChange={handleChange}
-            required 
-            />
-        </label>
-        <br />
-
-        <label>
-            Message:
-            <textarea
-            name="message"
-            value={formData.message}
-            onChange={handleChange}
-            required
-            />
-        </label>
-        <br />
-
-        <button type="submit">  Submit</button>
-    </form>
-);
+             />
+            <label hmtlFor="check" onChange={handleChange} className="check">
+                `I agree to the ${privacy} and terms of service.`
+            </label>
+            <br />
+            <button type="submit" className="button">Send message</button>
+            </div>
+            </div>
+        </form>
+    );
 }
 
 export default ContactForm;

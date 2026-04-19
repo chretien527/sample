@@ -1,0 +1,116 @@
+.div{
+    background-color: #534AB7;
+    border: none;
+    max-width: 500px;
+    margin: auto;
+    border-radius: 25px;
+}
+
+h2{
+    padding-left: 25px;
+}
+
+p{
+    padding-left: 25px;
+}
+
+.contact_us{
+    margin: 25px 0px 0px 25px;
+    border: none;
+    border-radius: 20px;
+
+}
+
+.form{
+    max-width: 600px;
+    border: none;
+    border-radius: 25px;
+    margin: auto;
+    height: 800px;
+    background-color: #EEEDFE;
+    font-family: poppins sans-serif;
+}
+
+.sdiv{
+    margin: 50px;
+}
+
+.names{
+    display: flex;
+    grid-template-columns: 1fr 1fr;
+    gap:12px;
+}
+
+.firstname{
+    border-style:solid;
+    border-color: #cbc7fe;
+    border-radius: 10px;
+    width:240px;
+    height:35px;
+    padding-left: 10px; 
+}
+
+input::placeholder {
+    color:#c7c3ff;
+}
+
+.lastname{
+    border-style:solid;
+    border-color: #cbc7fe;
+    border-radius: 10px;
+    width:240px;
+    height:35px;
+    padding-left: 10px;
+}
+
+.email{
+    border-style:solid;
+    border-color: #cbc7fe;
+    border-radius: 10px;
+    width:520px;
+    height:35px;
+    padding-left: 10px;
+}
+
+.dropdown {
+    border-style:solid;
+    border-color: #cbc7fe;
+    border-radius: 10px;
+    width:535px;
+    height:35px;
+    padding-left: 10px;
+}
+
+.overall {
+    padding: 40px 0px 40px 0px;
+    border-radius: 7px;
+}
+
+.textarea {
+    width: 520px;
+    padding-left:10px;
+    border: none;
+    border-radius: 20px;
+    height: 100px;
+}
+
+textarea::placeholder{
+    padding: 10px;
+    color:#c7c3ff
+}
+
+input[type="checkbox"]{
+    transform: scale(1.5);
+    margin: 15px 10px 15px 0px;
+}
+
+button {
+    background-color: #534AB7;
+    width: 520px;
+    padding-left:10px;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-size: 1.1rem;
+    height: 40px;
+}
